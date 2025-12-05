@@ -1,0 +1,83 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi", "Hello", "Hey", "Good morning", "Good afternoon", 
+        "Good evening", "Hi there", "Hello there", "Hey there"
+      ],
+      "responses": ["Hello! How can I help you today?", "Hi there! What can I assist you with?", "Greetings! I'm here to help with student queries."]
+    },
+    {
+      "tag": "attendance",
+      "patterns": [
+        "What is my attendance?", "Attendance status", "How many classes attended?", 
+        "attendance percentage", "My attendance", "Show my attendance", 
+        "Attendance report", "What's my attendance percentage?", "Check attendance"
+      ],
+      "responses": ["Your attendance is 85% for the current semester.", "You have attended 45 out of 50 classes (90%)."]
+    },
+    {
+      "tag": "timetable",
+      "patterns": [
+        "Show timetable", "Class schedule", "When is my next class?", 
+        "today's classes", "What classes today?", "Schedule for today", 
+        "Time table", "Weekly schedule", "Tomorrow classes", "Next week schedule"
+      ],
+      "responses": ["Your timetable for today: 9 AM - AI Lab, 11 AM - Data Structures, 2 PM - Mathematics.", "Today's schedule: Morning - AI Lab, Afternoon - Data Structures lecture."]
+    },
+    {
+      "tag": "exams",
+      "patterns": [
+        "Exam schedule", "When are exams?", "Midterm dates", 
+        "Final exam timetable", "Exam dates", "When is midterm?", 
+        "Final exam schedule", "Test dates", "Examination timetable", 
+        "When are final exams?"
+      ],
+      "responses": ["Midterm exams: Oct 15-20, Final exams: Dec 10-20. Check the university portal for details."]
+    },
+    {
+      "tag": "fees",
+      "patterns": [
+        "Fee structure", "Tuition fees", "How much to pay?", 
+        "fee payment deadline", "Pay fees", "Fee payment", 
+        "Fee due date", "Tuition fee amount", "How to pay fees?", 
+        "Fee details", "Payment deadline"
+      ],
+      "responses": ["Semester fee: ₹45,000. Last date for payment: 30th November. Payment link: university.edu/pay"]
+    },
+    {
+      "tag": "courses",
+      "patterns": [
+        "Available courses", "List of subjects", "What courses this semester?", 
+        "syllabus", "Course list", "Subjects this semester", 
+        "What subjects?", "Curriculum", "Study materials", "Course details"
+      ],
+      "responses": ["Core courses: AI, ML, Data Science. Electives: NLP, Computer Vision, IoT. Check the curriculum handbook."]
+    },
+    {
+      "tag": "faculty",
+      "patterns": [
+        "Who is my professor?", "Faculty contact", "Guide information", 
+        "teacher details", "Professor contact", "Faculty email", 
+        "Teacher information", "Who teaches AI?", "Faculty details", 
+        "Contact professor"
+      ],
+      "responses": ["AI Professor: Dr. Sharma (sharma@university.edu), ML Professor: Dr. Verma (verma@university.edu)"]
+    },
+    {
+      "tag": "library",
+      "patterns": [
+        "Library timings", "Book availability", "How to issue books?", 
+        "library rules", "Library hours", "When does library open?", 
+        "Library closing time", "Book issue", "Library card", "Study room booking"
+      ],
+      "responses": ["Library hours: 8 AM - 10 PM. Issue limit: 5 books for 14 days. E-library available 24/7."]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "See you", "Goodbye", "Thank you", "Thanks", "Thank you very much", "Bye bye", "See you later", "Take care"],
+      "responses": ["Goodbye! Have a great day!", "See you soon!", "You're welcome!", "Happy to help!"]
+    }
+  ]
+}
